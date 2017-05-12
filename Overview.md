@@ -15,10 +15,10 @@ Jennifer is also concerned about data portability, so she should be able to expo
 - User can create projects
     - User can link one or more repos to a project, and projects can cross over to multiple repos
 
-## Features
+### Features
 - Features contain tasks and are a sub-classification within a project
 
-# Teams
+### Teams
 - Invite users to teams
 - Users can belong to multiple teams
 - Teams get assigned to features
