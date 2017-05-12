@@ -4,6 +4,8 @@
 
 Jennifer is a project manager at GoodWidgets, Inc. She wants a system that will help her team stay organized, and works with multiple third-party integrations so she has one, singular place to figure out what she and her team need to be working on. She would also love it if she could keep her personal to-dos there as well, as Jennifer is pretty overwhelmed, but she doesn't want the rest of her company to see those, maybe just her spouse, Tamesha. 
 
+Jennifer is also concerned about data portability, so she should be able to export her data at any time.
+
 ### Signup
 - Multi-tenant
 - User+Org signs up and is sent to subdomain page
@@ -16,7 +18,12 @@ Jennifer is a project manager at GoodWidgets, Inc. She wants a system that will 
 ## Features
 - Features contain tasks and are a sub-classification within a project
 
-### Task List
+# Teams
+- Invite users to teams
+- Users can belong to multiple teams
+- Teams get assigned to features
+
+### Task/Ticket List
 - Tasks can be private or public
 - Slack command to add/delete/complete to-do list
 - Slack command to add/delete/assign/defer/complete to-do list item
